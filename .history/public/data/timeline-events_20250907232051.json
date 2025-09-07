@@ -1,0 +1,118 @@
+{
+  "events": [
+    {
+      "id": "fela-london-1960",
+      "title": "Fela Kuti's London Years",
+      "description": "Fela Anikulapo Kuti begins his musical journey in London, studying music and trumpet at Trinity College of Music. He immerses himself in jazz and classical music while maintaining strong connections to his Nigerian roots.",
+      "date": "1960",
+      "category": "origins",
+      "tags": ["Fela Kuti", "London", "education", "jazz"],
+      "media": [
+        {
+          "id": "fela-portrait-1960",
+          "type": "image",
+          "url": "/images/fela-london-1960.jpg",
+          "title": "Fela Kuti in London (1960)",
+          "caption": "Young Fela Kuti during his London years"
+        }
+      ],
+      "wikipediaLink": "https://en.wikipedia.org/wiki/Fela_Kuti",
+      "significance": "high"
+    },
+    {
+      "id": "koola-lobitos-1961",
+      "title": "Formation of Koola Lobitos",
+      "description": "Fela forms his first professional band, Koola Lobitos, blending African rhythms with jazz and funk influences. The band quickly gains popularity in West Africa for its innovative sound.",
+      "date": "1961",
+      "category": "origins",
+      "tags": ["Koola Lobitos", "band formation", "West Africa"],
+      "media": [
+        {
+          "id": "koola-lobitos-performance",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "title": "Koola Lobitos Live Performance",
+          "caption": "Early performance showcasing the band's innovative style"
+        }
+      ],
+      "significance": "high"
+    },
+    {
+      "id": "nigeria-70-1963",
+      "title": "Evolution to Nigeria 70",
+      "description": "Fela returns to Nigeria and transforms Koola Lobitos into Nigeria 70, incorporating more African elements and traditional rhythms. This marks the beginning of Afrobeat's distinctive sound.",
+      "date": "1963",
+      "category": "development",
+      "tags": ["Nigeria 70", "Afrobeat", "African rhythms"],
+      "media": [
+        {
+          "id": "nigeria-70-album-cover",
+          "type": "image",
+          "url": "/images/nigeria-70-album.jpg",
+          "title": "Nigeria 70 Album Cover",
+          "caption": "Iconic album cover representing the band's evolution"
+        }
+      ],
+      "significance": "high"
+    },
+    {
+      "id": "afrobeat-coinage-1968",
+      "title": "Afrobeat Term Coined",
+      "description": "The term 'Afrobeat' is officially coined, describing Fela's unique fusion of African rhythms with American funk and jazz. This marks Afrobeat as a distinct musical genre.",
+      "date": "1968",
+      "category": "development",
+      "tags": ["Afrobeat", "terminology", "genre definition"],
+      "media": [],
+      "significance": "medium"
+    },
+    {
+      "id": "political-activism-1970s",
+      "title": "Political Activism and Social Commentary",
+      "description": "Fela becomes increasingly political, using his music to critique Nigerian government corruption and social issues. His music becomes a powerful voice for social change.",
+      "date": "1970",
+      "category": "activism",
+      "tags": ["political activism", "social commentary", "Nigeria"],
+      "media": [
+        {
+          "id": "fela-political-interview",
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "title": "Fela on Political Activism",
+          "caption": "Fela discussing his political views and music's role in activism"
+        }
+      ],
+      "significance": "high"
+    }
+  ],
+  "categories": [
+    {
+      "id": "origins",
+      "name": "Origins",
+      "description": "The early formation and development of Afrobeat",
+      "color": "#3B82F6"
+    },
+    {
+      "id": "development",
+      "name": "Development",
+      "description": "Evolution and refinement of the Afrobeat sound",
+      "color": "#10B981"
+    },
+    {
+      "id": "activism",
+      "name": "Activism",
+      "description": "Political and social impact of Afrobeat music",
+      "color": "#F59E0B"
+    }
+  ],
+  "metadata": {
+    "title": "Afrobeat History Timeline",
+    "description": "Interactive timeline exploring the origins and evolution of Afrobeat music",
+    "version": "1.0.0",
+    "lastUpdated": "2024-01-15",
+    "totalEvents": 5,
+    "dateRange": {
+      "start": "1960",
+      "end": "1970"
+    }
+  }
+}
